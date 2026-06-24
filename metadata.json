@@ -1,0 +1,6 @@
+{
+  "name": "Student Management System",
+  "description": "A modern, highly polished, and responsive Student Management System dashboard featuring interactive forms, real-time statistics, search, edit/delete capabilities, sortable columns, and full local storage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
